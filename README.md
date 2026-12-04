@@ -1,57 +1,30 @@
-# ENSIA News API (Flask)
+# Flask API Experiments
 
-A small Flask backend that serves sample news data and category metadata for an ENSIA student mobile application.
+A small Flask sandbox created while testing simple API routes and JSON responses.
 
-## Features
+This repository is an early learning experiment, not a maintained application or a featured portfolio project.
 
-- `GET /` — returns a simple welcome message.
-- `GET /news.all.get` — reads and returns articles from `news_data.json`.
-- `GET /news.categories.get` — returns a static list of news categories with a generated timestamp.
+## What it contains
 
-## Requirements
+- A basic welcome route.
+- An endpoint that reads sample news data from `news_data.json`.
+- An endpoint that returns a small list of news categories.
 
-- Python 3
-- Flask
-
-## Setup
+## Run locally
 
 ```bash
 python -m venv .venv
 ```
 
-Activate the environment:
-
-- Windows PowerShell: `.venv\\Scripts\\Activate.ps1`
-- macOS/Linux: `source .venv/bin/activate`
-
-Install dependencies:
+Activate the environment, then install the dependencies:
 
 ```bash
 pip install -r requirements.txt
-```
-
-## Run
-
-From the repository root:
-
-```bash
 python backend.py
 ```
 
-The development server listens on port `8080`. Open `http://127.0.0.1:8080/`.
+The development server runs on port `8080`.
 
-## Project structure
+## Status
 
-```text
-.
-├── backend.py
-├── news_data.json
-├── requirements.txt
-└── README.md
-```
-
-## Notes
-
-- This is a minimal development backend, not a production deployment.
-- The article endpoint expects `news_data.json` to be present in the working directory.
-- Configure production hosting, validation, error handling, and CORS deliberately before exposing the API publicly.
+Archived in spirit: kept as a record of an early Flask experiment. No production guarantees, active development, or security review are intended.
